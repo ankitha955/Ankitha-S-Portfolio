@@ -1,4 +1,4 @@
-# Ankitha S. — React Data Analyst Portfolio
+# Ankitha S — React Data Analyst Portfolio
 
 A responsive portfolio built with React, Vite and plain CSS.
 
@@ -18,7 +18,7 @@ A responsive portfolio built with React, Vite and plain CSS.
 ## Personalise before publishing
 - In `src/main.jsx`, replace `your.email@example.com` with your real email.
 - Replace the LinkedIn and GitHub homepage links with your profile URLs.
-- Add your resume as `public/assets/Ankitha_S_Resume.pdf` and add a resume link/button if desired.
+- Add your resume as `https://drive.google.com/file/d/1VeWNDUNlKjpwjsP8FPc3EUDfHP9L15EB/view?usp=sharing` and add a resume link/button if desired.
 - Add verified GitHub repository links and real project screenshots when available.
 - Check that every listed skill accurately reflects your current ability.
 
